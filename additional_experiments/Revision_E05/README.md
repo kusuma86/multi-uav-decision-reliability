@@ -1,0 +1,2 @@
+# Controlled tie-breaking and score attribution
+`05_score_attribution.py` reproduces the preliminary zero-margin comparison. The manuscript's full margin-by-penalty comparison is produced by `../Revision_Audit/e05_extended.py`, with archived results in `../Revision_Audit/E05_extended.csv`. The preliminary `original_solver_contrasts.csv` is retained as historical evidence; the extended CSV is the authoritative source for the manuscript table.

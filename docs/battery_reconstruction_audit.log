@@ -1,0 +1,43 @@
+PASS: all 240 baseline pairs match original archived utilities
+       scenario  battery           policy  utility  perfect      gap
+biased_optimism      120             full 0.708833 0.869639 0.160806
+biased_optimism      120 no_margin_stable 0.723583 0.869639 0.146056
+biased_optimism      240             full 0.758694 0.873278 0.114583
+biased_optimism      240 no_margin_stable 0.762222 0.873278 0.111056
+biased_optimism      480             full 0.761000 0.873278 0.112278
+biased_optimism      480 no_margin_stable 0.763806 0.873278 0.109472
+biased_optimism  1000000             full 0.761000 0.873278 0.112278
+biased_optimism  1000000 no_margin_stable 0.763806 0.873278 0.109472
+     high_noise      120             full 0.315611 0.853639 0.538028
+     high_noise      120 no_margin_stable 0.387333 0.853639 0.466306
+     high_noise      240             full 0.507944 0.854278 0.346333
+     high_noise      240 no_margin_stable 0.578528 0.854278 0.275750
+     high_noise      480             full 0.625139 0.854278 0.229139
+     high_noise      480 no_margin_stable 0.656111 0.854278 0.198167
+     high_noise  1000000             full 0.628111 0.854278 0.226167
+     high_noise  1000000 no_margin_stable 0.656444 0.854278 0.197833
+      low_noise      120             full 0.711111 0.831278 0.120167
+      low_noise      120 no_margin_stable 0.717000 0.831278 0.114278
+      low_noise      240             full 0.781278 0.832889 0.051611
+      low_noise      240 no_margin_stable 0.782500 0.832889 0.050389
+      low_noise      480             full 0.784611 0.832889 0.048278
+      low_noise      480 no_margin_stable 0.787111 0.832889 0.045778
+      low_noise  1000000             full 0.784611 0.832889 0.048278
+      low_noise  1000000 no_margin_stable 0.787111 0.832889 0.045778
+   severe_shift      120             full 0.218750 0.875889 0.657139
+   severe_shift      120 no_margin_stable 0.226167 0.875889 0.649722
+   severe_shift      240             full 0.367500 0.879444 0.511944
+   severe_shift      240 no_margin_stable 0.374361 0.879444 0.505083
+   severe_shift      480             full 0.487528 0.879444 0.391917
+   severe_shift      480 no_margin_stable 0.513694 0.879444 0.365750
+   severe_shift  1000000             full 0.499611 0.879444 0.379833
+   severe_shift  1000000 no_margin_stable 0.528667 0.879444 0.350778
+       scenario  perfect     travel  execution  relocations  median_first_three_below_five  second_half_deferral
+biased_optimism    False 297.763521 284.013333    29.000000                           66.0              0.316500
+biased_optimism     True 113.649857 307.728333    12.700000                           80.0              0.186333
+     high_noise    False 457.149387 140.165000    40.466667                           31.0              0.943667
+     high_noise     True 124.706266 303.450000    13.800000                           80.0              0.210667
+      low_noise    False 261.838142 265.200000    25.300000                           75.5              0.422167
+      low_noise     True 131.207763 298.010000    14.033333                           80.0              0.236500
+   severe_shift    False 510.761635  84.801667    41.900000                           20.5              0.987500
+   severe_shift     True 123.297224 308.011667    13.500000                           80.0              0.183667

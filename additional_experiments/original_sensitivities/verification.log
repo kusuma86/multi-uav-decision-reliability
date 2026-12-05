@@ -1,0 +1,23 @@
+PASS: 720 default-solver records match archived factorial data
+Tie pooled means:             safe_utility_ratio  unsafe_per_opportunity  deferral_rate  critical_safe_rate    switches
+mode                                                                                                 
+default               0.017757               -0.012097            0.0            0.035313 -139.519444
+randomized            0.021780               -0.014701            0.0            0.043021 -141.141667
+Tie equal scenario means:             safe_utility_ratio  unsafe_per_opportunity  deferral_rate  critical_safe_rate    switches
+mode                                                                                                 
+default               0.018346               -0.012426            0.0            0.036771 -137.358333
+randomized            0.022475               -0.015033            0.0            0.045446 -139.038095
+       scenario           policy  utility  perfect      gap
+biased_optimism       continuous 0.664194 0.834222 0.170028
+biased_optimism             full 0.656556 0.831278 0.174722
+biased_optimism no_margin_stable 0.657889 0.831278 0.173389
+     high_noise       continuous 0.355556 0.834222 0.478667
+     high_noise             full 0.317639 0.831278 0.513639
+     high_noise no_margin_stable 0.365139 0.831278 0.466139
+      low_noise       continuous 0.713056 0.834222 0.121167
+      low_noise             full 0.711111 0.831278 0.120167
+      low_noise no_margin_stable 0.717000 0.831278 0.114278
+   severe_shift       continuous 0.220389 0.834222 0.613833
+   severe_shift             full 0.226667 0.831278 0.604611
+   severe_shift no_margin_stable 0.235472 0.831278 0.595806
+High-low gap: 0.3518611111111111 [0.3167375  0.38797361]

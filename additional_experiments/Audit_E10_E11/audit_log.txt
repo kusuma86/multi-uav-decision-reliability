@@ -1,0 +1,10 @@
+10 rows 8640 conditions 144 summary max error 5.684341886080802e-14 bootstrap rows 5796 max error 1.7053025658242404e-13
+ energy residual 1.8758328224066645e-12
+perfect_ energy residual 1.8758328224066645e-12
+positive gap CI 36 36
+11 rows 17280 conditions 288 summary max error 2.2737367544323206e-13 bootstrap rows 2160 max error 2.2737367544323206e-13
+positive mean gaps 288
+False switch reduction 72 utility gain 53 utility loss 3
+True switch reduction 72 utility gain 16 utility loss 17
+timing rows 14400 max error 9.71445146547012e-17
+PASS
